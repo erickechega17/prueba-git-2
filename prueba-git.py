@@ -2,3 +2,5 @@ nombre = 'erick'
 apellido = 'echegaray'
 edad = 28
 barrio = "guemes"
+
+estado = "estoy en master-0"
